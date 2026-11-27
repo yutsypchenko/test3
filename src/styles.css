@@ -130,3 +130,101 @@ h1 em,h2 em { color:#bd897b; font-weight:500; }
   .contact-details { gap:20px; }
   .site-footer .container { text-align:center; }
 }
+
+
+/* Квіткова анімація */
+.hero-image-wrap {
+  animation: hero-arrive 1.1s cubic-bezier(.2,.7,.2,1) both;
+}
+.hero-image {
+  animation: bouquet-breathe 9s ease-in-out 1.1s infinite alternate;
+  transform-origin: center;
+}
+.image-sticker {
+  animation: sticker-sway 5s ease-in-out 1.5s infinite;
+}
+.hero-image-wrap::before {
+  content: '✿';
+  position: absolute;
+  z-index: 3;
+  top: 12%;
+  right: -9px;
+  color: #c58f80;
+  font-size: 30px;
+  opacity: 0;
+  pointer-events: none;
+  animation: petal-drift 7s ease-in-out 1.2s infinite;
+}
+.flower-card {
+  animation: flower-rise .8s cubic-bezier(.2,.7,.2,1) both;
+}
+.bouquet-grid > div:nth-child(2) .flower-card { animation-delay: .16s; }
+.bouquet-grid > div:nth-child(3) .flower-card { animation-delay: .32s; }
+.flower-photo-wrap img {
+  transition: transform .8s cubic-bezier(.2,.7,.2,1), filter .8s ease;
+}
+.flower-card:hover .flower-photo-wrap img {
+  transform: scale(1.075) rotate(-1deg);
+  filter: saturate(1.08);
+}
+.flower-photo-wrap::after {
+  content: '✧';
+  position: absolute;
+  right: 18px;
+  top: 15px;
+  color: #fff8e9;
+  font-size: 25px;
+  opacity: 0;
+  transform: scale(.4) rotate(-35deg);
+  transition: opacity .35s ease, transform .45s ease;
+  pointer-events: none;
+}
+.flower-card:hover .flower-photo-wrap::after {
+  opacity: .95;
+  transform: scale(1) rotate(0);
+}
+.note-flower {
+  display: inline-block;
+  animation: flower-turn 12s linear infinite;
+}
+.perk-icon {
+  transition: transform .4s ease, background .4s ease;
+}
+.perk-card:hover .perk-icon {
+  transform: translateY(-7px) rotate(-12deg);
+  background: #f0e5dc;
+}
+@keyframes hero-arrive {
+  from { opacity: 0; transform: translateY(24px) scale(.985); }
+  to { opacity: 1; transform: translateY(0) scale(1); }
+}
+@keyframes bouquet-breathe {
+  from { transform: scale(1); }
+  to { transform: scale(1.035); }
+}
+@keyframes sticker-sway {
+  0%, 100% { transform: rotate(-10deg) translateY(0); }
+  50% { transform: rotate(-5deg) translateY(-7px); }
+}
+@keyframes petal-drift {
+  0% { opacity: 0; transform: translate(0, 15px) rotate(0deg); }
+  20% { opacity: .8; }
+  75% { opacity: .65; }
+  100% { opacity: 0; transform: translate(-45px, 115px) rotate(120deg); }
+}
+@keyframes flower-rise {
+  from { opacity: 0; transform: translateY(28px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+@keyframes flower-turn {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: .01ms !important;
+    animation-iteration-count: 1 !important;
+    scroll-behavior: auto !important;
+    transition-duration: .01ms !important;
+  }
+}
