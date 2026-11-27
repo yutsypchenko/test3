@@ -228,3 +228,46 @@ h1 em,h2 em { color:#bd897b; font-weight:500; }
     transition-duration: .01ms !important;
   }
 }
+
+
+/* Великий букет, що розквітає */
+.blooming-bouquet-section { padding: 48px 0 82px; overflow: hidden; }
+.blooming-bouquet-card {
+  min-height: 490px; position: relative; overflow: hidden; display: grid;
+  grid-template-columns: .8fr 1.2fr; align-items: center;
+  background: radial-gradient(circle at 75% 42%, #f5e6df 0, #eee8dc 38%, #e8e8dc 100%);
+  padding: 30px 6%; border-radius: 2px;
+}
+.blooming-bouquet-copy { position: relative; z-index: 2; max-width: 340px; }
+.blooming-bouquet-copy .eyebrow { margin-bottom: 16px; }
+.blooming-bouquet-copy h2 { color: var(--forest); font: 500 clamp(38px,4.2vw,57px)/1.12 'Playfair Display',serif; letter-spacing: -1.5px; }
+.blooming-bouquet-copy h2 em { color: #bd897b; }
+.blooming-bouquet-copy > p:last-child { color: #777d70; font-size: 13px; line-height: 1.9; max-width: 300px; }
+.blooming-bouquet-art { min-width: 0; height: 455px; position: relative; display:flex; align-items:center; justify-content:center; }
+.animated-bouquet { width: min(100%, 590px); height: 100%; overflow: visible; filter: drop-shadow(0 22px 18px rgba(67,58,43,.12)); animation: bouquet-hover 5s ease-in-out infinite; }
+.bouquet-flower { transform-box: fill-box; transform-origin: center; animation: flower-open 1.8s cubic-bezier(.2,.8,.2,1) both, flower-sway 5s ease-in-out 1.8s infinite; }
+.flower-back-left { animation-delay: .2s, 2s; }
+.flower-back-right { animation-delay: .45s, 2.25s; }
+.flower-center { animation-delay: .7s, 2.5s; }
+.flower-front-left { animation-delay: .95s, 2.75s; }
+.flower-front-right { animation-delay: 1.2s, 3s; }
+.bouquet-leaves { transform-origin: 50% 100%; animation: leaves-sway 6s ease-in-out infinite; }
+.bouquet-paper { transform-origin: 50% 0%; animation: paper-sway 5s ease-in-out infinite; }
+.bouquet-ribbon { transform-origin: 50% 50%; animation: ribbon-flutter 3.8s ease-in-out infinite; }
+.bouquet-sparkle { position:absolute; color:#bd897b; font-size:34px; animation: sparkle-float 4s ease-in-out infinite; }
+.sparkle-one { top:15%; right:12%; }
+.sparkle-two { bottom:20%; left:9%; font-size:25px; animation-delay:1.5s; }
+@keyframes bouquet-hover { 0%,100% { transform: translateY(5px) rotate(-1deg); } 50% { transform: translateY(-9px) rotate(1deg); } }
+@keyframes flower-open { from { opacity:.25; transform: scale(.08) rotate(-35deg); } to { opacity:1; transform:scale(1) rotate(0); } }
+@keyframes flower-sway { 0%,100% { rotate: -2deg; } 50% { rotate: 2deg; } }
+@keyframes leaves-sway { 0%,100% { rotate: -1.5deg; } 50% { rotate: 1.5deg; } }
+@keyframes paper-sway { 0%,100% { rotate: -.5deg; } 50% { rotate: .5deg; } }
+@keyframes ribbon-flutter { 0%,100% { transform: rotate(-2deg); } 50% { transform: rotate(3deg); } }
+@keyframes sparkle-float { 0%,100% { opacity:.35; transform: translateY(4px) rotate(0); } 50% { opacity:1; transform: translateY(-12px) rotate(20deg); } }
+@media (max-width: 767.98px) {
+  .blooming-bouquet-section { padding: 28px 0 55px; }
+  .blooming-bouquet-card { grid-template-columns: 1fr; padding: 35px 22px 12px; }
+  .blooming-bouquet-copy { text-align:center; margin:0 auto; }
+  .blooming-bouquet-copy > p:last-child { margin-left:auto; margin-right:auto; }
+  .blooming-bouquet-art { height: min(78vw, 390px); margin-top: -4px; }
+}
