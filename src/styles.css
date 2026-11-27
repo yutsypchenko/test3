@@ -271,3 +271,70 @@ h1 em,h2 em { color:#bd897b; font-weight:500; }
   .blooming-bouquet-copy > p:last-child { margin-left:auto; margin-right:auto; }
   .blooming-bouquet-art { height: min(78vw, 390px); margin-top: -4px; }
 }
+
+/* Реалістичний букет: фотографія замість схематичної SVG-ілюстрації */
+.blooming-bouquet-card {
+  background: linear-gradient(120deg, #f1eee5 0%, #f5e8e2 58%, #e8e7dc 100%);
+}
+.blooming-bouquet-art {
+  height: 490px;
+  perspective: 1000px;
+}
+.real-bouquet-scene {
+  position: relative;
+  width: min(100%, 570px);
+  height: 455px;
+  overflow: hidden;
+  border-radius: 48% 48% 4px 4px;
+  isolation: isolate;
+  box-shadow: 0 24px 55px rgba(62, 54, 43, .16);
+  animation: real-bouquet-float 7s ease-in-out infinite;
+}
+.real-bouquet-scene::after {
+  content: '';
+  position: absolute;
+  inset: 45% 0 0;
+  background: linear-gradient(180deg, transparent 35%, rgba(35, 40, 31, .18));
+  pointer-events: none;
+}
+.real-bouquet-photo {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+  object-position: center 52%;
+  transform: scale(1.015);
+  animation: real-bouquet-breathe 12s ease-in-out infinite alternate;
+  filter: saturate(.94) contrast(1.02);
+}
+.photo-petal {
+  position: absolute;
+  z-index: 2;
+  color: #f5d6d0;
+  text-shadow: 0 2px 8px rgba(62, 45, 40, .15);
+  pointer-events: none;
+  opacity: 0;
+}
+.petal-a { top: 24%; left: 12%; font-size: 19px; animation: photo-petal-drift 9s ease-in-out 1s infinite; }
+.petal-b { top: 13%; right: 15%; font-size: 14px; animation: photo-petal-drift 11s ease-in-out 4s infinite; }
+.petal-c { top: 48%; right: 9%; font-size: 25px; animation: photo-petal-drift 10s ease-in-out 2.5s infinite; }
+@keyframes real-bouquet-float {
+  0%, 100% { transform: translateY(3px) rotate(-.35deg); }
+  50% { transform: translateY(-7px) rotate(.35deg); }
+}
+@keyframes real-bouquet-breathe {
+  from { transform: scale(1.015); }
+  to { transform: scale(1.075); }
+}
+@keyframes photo-petal-drift {
+  0% { opacity: 0; transform: translate3d(0, 14px, 0) rotate(0deg); }
+  18%, 65% { opacity: .8; }
+  100% { opacity: 0; transform: translate3d(-32px, 105px, 0) rotate(115deg); }
+}
+@media (max-width: 767.98px) {
+  .blooming-bouquet-art { height: min(88vw, 410px); }
+  .real-bouquet-scene { height: min(82vw, 390px); border-radius: 46% 46% 4px 4px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .real-bouquet-scene, .real-bouquet-photo, .photo-petal { animation: none !important; }
+}
