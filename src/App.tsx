@@ -93,6 +93,62 @@ function App() {
           </div>
         </section>
 
+        <section className="blooming-bouquet-section" aria-label="Анімований великий букет квітів">
+          <div className="container">
+            <div className="blooming-bouquet-card">
+              <div className="blooming-bouquet-copy">
+                <p className="eyebrow">ТРОХИ МАГІЇ КВІТІВ</p>
+                <h2>Букет, що <em>розквітає</em></h2>
+                <p>Наче щойно зібраний у квітковому саду — великий, ніжний і сповнений тепла.</p>
+              </div>
+              <div className="blooming-bouquet-art">
+                <span className="bouquet-sparkle sparkle-one">✧</span>
+                <span className="bouquet-sparkle sparkle-two">✳</span>
+                <svg className="animated-bouquet" viewBox="0 0 620 510" role="img" aria-label="Великий рожево-кремовий букет із троянд, ромашок і зеленого листя">
+                  <defs>
+                    <linearGradient id="paperShade" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stopColor="#f4e8d9"/><stop offset="1" stopColor="#d9c4ad"/></linearGradient>
+                    <linearGradient id="stemShade" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stopColor="#789276"/><stop offset="1" stopColor="#34543e"/></linearGradient>
+                  </defs>
+                  <g className="bouquet-leaves" fill="#66816a" stroke="#49664f" strokeWidth="2">
+                    <path d="M302 390 Q160 280 126 165 Q250 205 302 390Z"/>
+                    <path d="M306 390 Q410 250 490 170 Q475 300 306 390Z"/>
+                    <path d="M300 390 Q205 315 190 225 Q285 260 300 390Z" fill="#8da184"/>
+                    <path d="M310 390 Q390 315 430 235 Q430 330 310 390Z" fill="#82977a"/>
+                    <path d="M298 390 Q260 270 285 160 Q345 260 298 390Z" fill="#789276"/>
+                  </g>
+                  <g fill="none" stroke="url(#stemShade)" strokeWidth="8" strokeLinecap="round">
+                    <path d="M305 420 Q205 275 175 130"/><path d="M310 420 Q405 280 450 140"/><path d="M305 420 Q255 260 270 95"/><path d="M312 420 Q350 260 355 115"/><path d="M308 420 Q310 280 315 185"/>
+                  </g>
+                  <g className="bouquet-flower flower-back-left" transform="translate(174 128)">
+                    <g fill="#e9aeb0"><ellipse cy="-28" rx="19" ry="31"/><ellipse cy="-28" rx="19" ry="31" transform="rotate(60)"/><ellipse cy="-28" rx="19" ry="31" transform="rotate(120)"/><ellipse cy="-28" rx="19" ry="31" transform="rotate(180)"/><ellipse cy="-28" rx="19" ry="31" transform="rotate(240)"/><ellipse cy="-28" rx="19" ry="31" transform="rotate(300)"/></g><circle r="17" fill="#d58b78"/><circle r="8" fill="#f3d9a5"/>
+                  </g>
+                  <g className="bouquet-flower flower-back-right" transform="translate(450 140)">
+                    <g fill="#f4d9c9"><ellipse cy="-27" rx="18" ry="29"/><ellipse cy="-27" rx="18" ry="29" transform="rotate(60)"/><ellipse cy="-27" rx="18" ry="29" transform="rotate(120)"/><ellipse cy="-27" rx="18" ry="29" transform="rotate(180)"/><ellipse cy="-27" rx="18" ry="29" transform="rotate(240)"/><ellipse cy="-27" rx="18" ry="29" transform="rotate(300)"/></g><circle r="16" fill="#dba47e"/><circle r="7" fill="#f7e9b9"/>
+                  </g>
+                  <g className="bouquet-flower flower-center" transform="translate(310 100)">
+                    <g fill="#f3c6c4"><ellipse cy="-34" rx="22" ry="37"/><ellipse cy="-34" rx="22" ry="37" transform="rotate(45)"/><ellipse cy="-34" rx="22" ry="37" transform="rotate(90)"/><ellipse cy="-34" rx="22" ry="37" transform="rotate(135)"/><ellipse cy="-34" rx="22" ry="37" transform="rotate(180)"/><ellipse cy="-34" rx="22" ry="37" transform="rotate(225)"/><ellipse cy="-34" rx="22" ry="37" transform="rotate(270)"/><ellipse cy="-34" rx="22" ry="37" transform="rotate(315)"/></g><circle r="20" fill="#c77d72"/><circle r="10" fill="#f3d49a"/>
+                  </g>
+                  <g className="bouquet-flower flower-front-left" transform="translate(235 205)">
+                    <g fill="#fff0df"><ellipse cy="-25" rx="15" ry="27"/><ellipse cy="-25" rx="15" ry="27" transform="rotate(45)"/><ellipse cy="-25" rx="15" ry="27" transform="rotate(90)"/><ellipse cy="-25" rx="15" ry="27" transform="rotate(135)"/><ellipse cy="-25" rx="15" ry="27" transform="rotate(180)"/><ellipse cy="-25" rx="15" ry="27" transform="rotate(225)"/><ellipse cy="-25" rx="15" ry="27" transform="rotate(270)"/><ellipse cy="-25" rx="15" ry="27" transform="rotate(315)"/></g><circle r="13" fill="#dcae65"/>
+                  </g>
+                  <g className="bouquet-flower flower-front-right" transform="translate(390 210)">
+                    <g fill="#dca0a4"><ellipse cy="-27" rx="18" ry="30"/><ellipse cy="-27" rx="18" ry="30" transform="rotate(60)"/><ellipse cy="-27" rx="18" ry="30" transform="rotate(120)"/><ellipse cy="-27" rx="18" ry="30" transform="rotate(180)"/><ellipse cy="-27" rx="18" ry="30" transform="rotate(240)"/><ellipse cy="-27" rx="18" ry="30" transform="rotate(300)"/></g><circle r="15" fill="#c47b70"/><circle r="7" fill="#f5d69c"/>
+                  </g>
+                  <g className="bouquet-paper">
+                    <path d="M145 260 Q305 335 475 260 L395 465 Q310 500 225 465Z" fill="url(#paperShade)" stroke="#c9b49d" strokeWidth="2"/>
+                    <path d="M145 260 Q300 390 475 260 L405 350 Q305 410 215 350Z" fill="#f8eee2" opacity=".8"/>
+                    <path d="M225 465 Q310 490 395 465 L365 485 Q310 510 255 485Z" fill="#d1b99e"/>
+                  </g>
+                  <g className="bouquet-ribbon" fill="none" stroke="#bd8174" strokeWidth="13" strokeLinecap="round" strokeLinejoin="round">
+                    <path d="M270 385 Q220 350 205 395 Q220 435 290 405"/><path d="M350 385 Q400 350 415 395 Q400 435 330 405"/><path d="M310 390 L310 445"/>
+                  </g>
+                  <path d="M310 395 Q275 365 265 395 Q270 425 310 410 Q350 425 355 395 Q345 365 310 395Z" fill="#c98c7e"/>
+                </svg>
+              </div>
+            </div>
+          </div>
+        </section>
+
         <section className="intro-strip">
           <div className="container d-flex flex-column flex-md-row justify-content-between align-items-md-center gap-3">
             <p>Квіти — це мова, яку розуміє серце.</p>
