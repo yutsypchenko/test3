@@ -252,6 +252,27 @@ function App() {
           <span>© 2025 Пелюстка. З любов’ю до квітів.</span>
         </div>
       </footer>
+
+      <a
+        className="btn btn-dark-green rounded-circle d-flex align-items-center justify-content-center"
+        href="#home"
+        aria-label="Повернутися на початок сторінки"
+        title="На початок"
+        style={{
+          position: 'fixed',
+          right: '24px',
+          bottom: '24px',
+          width: '48px',
+          height: '48px',
+          padding: 0,
+          fontSize: '24px',
+          lineHeight: 1,
+          zIndex: 1000,
+          boxShadow: '0 4px 14px rgba(38, 59, 48, .2)',
+        }}
+      >
+        ↑
+      </a>
     </>
   )
 }
