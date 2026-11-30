@@ -10,6 +10,10 @@
 - Bootstrap 5
 - CSS
 
+## Website Creation Tools
+
+This website is developed with the help of **ChatGPT** and **GitHub**. ChatGPT is used for assistance with planning, writing, and improving the code, while GitHub is used for version control and project hosting.
+
 ## Запуск локально
 
 1. Встановіть Node.js (рекомендовано актуальну LTS-версію).
