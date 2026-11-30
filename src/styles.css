@@ -338,3 +338,42 @@ h1 em,h2 em { color:#bd897b; font-weight:500; }
 @media (prefers-reduced-motion: reduce) {
   .real-bouquet-scene, .real-bouquet-photo, .photo-petal { animation: none !important; }
 }
+
+
+/* Повноцінний квітковий букет із видимими бутонами та стеблами */
+.botanical-bouquet {
+  display: block;
+  width: min(100%, 590px);
+  height: 100%;
+  overflow: visible;
+  filter: drop-shadow(0 22px 18px rgba(67,58,43,.13));
+  animation: botanical-float 6s ease-in-out infinite;
+}
+.bouquet-stems path { stroke-dasharray: 260; stroke-dashoffset: 260; animation: stem-grow 1.8s ease-out forwards; }
+.bouquet-stems path:nth-child(2) { animation-delay: .12s; }
+.bouquet-stems path:nth-child(3) { animation-delay: .2s; }
+.bouquet-stems path:nth-child(4) { animation-delay: .28s; }
+.bouquet-stems path:nth-child(5) { animation-delay: .36s; }
+.bouquet-stems path:nth-child(6) { animation-delay: .44s; }
+.bouquet-stems path:nth-child(7) { animation-delay: .52s; }
+.bouquet-leaf-cluster { transform-origin: 50% 100%; animation: botanical-leaves 5s ease-in-out infinite; }
+.bloom { transform-box: fill-box; transform-origin: center; opacity: 0; animation: botanical-bloom .95s cubic-bezier(.2,.8,.2,1) forwards, botanical-sway 5s ease-in-out 1s infinite; }
+.bloom-1 { animation-delay: .5s, 1.5s; }
+.bloom-2 { animation-delay: .72s, 1.72s; }
+.bloom-3 { animation-delay: .94s, 1.94s; }
+.bloom-4 { animation-delay: 1.16s, 2.16s; }
+.bloom-5 { animation-delay: 1.38s, 2.38s; }
+.bloom-6 { animation-delay: 1.6s, 2.6s; }
+.bloom-7 { animation-delay: 1.82s, 2.82s; }
+.flower-shape { transform-box: fill-box; transform-origin: center; }
+@keyframes stem-grow { to { stroke-dashoffset: 0; } }
+@keyframes botanical-bloom { from { opacity: 0; transform: scale(.08) rotate(-35deg); } to { opacity: 1; transform: scale(1) rotate(0); } }
+@keyframes botanical-sway { 0%,100% { rotate: -1.5deg; } 50% { rotate: 1.5deg; } }
+@keyframes botanical-float { 0%,100% { transform: translateY(3px) rotate(-.35deg); } 50% { transform: translateY(-7px) rotate(.35deg); } }
+@keyframes botanical-leaves { 0%,100% { rotate: -1deg; } 50% { rotate: 1deg; } }
+@media (max-width: 767.98px) {
+  .botanical-bouquet { width: 100%; height: 100%; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .botanical-bouquet, .bouquet-stems path, .bouquet-leaf-cluster, .bloom { animation: none !important; opacity: 1; stroke-dashoffset: 0; }
+}
