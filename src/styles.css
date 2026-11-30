@@ -377,3 +377,10 @@ h1 em,h2 em { color:#bd897b; font-weight:500; }
 @media (prefers-reduced-motion: reduce) {
   .botanical-bouquet, .bouquet-stems path, .bouquet-leaf-cluster, .bloom { animation: none !important; opacity: 1; stroke-dashoffset: 0; }
 }
+
+
+/* Плавна прокрутка до розділів сторінки */
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 90px;
+}
