@@ -467,3 +467,60 @@ html {
 .bouquet-count-label {
   display: inline-block;
 }
+
+
+/* Compact icon-only copy control beside the phone number */
+.phone-number-row {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.phone-copy-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 30px;
+  height: 30px;
+  padding: 0;
+  border: 1px solid rgba(57, 82, 63, .28);
+  border-radius: 50%;
+  background: transparent;
+  color: var(--forest);
+  cursor: pointer;
+  transition: background-color .2s ease, color .2s ease, border-color .2s ease, transform .2s ease;
+}
+
+.phone-copy-button svg {
+  width: 15px;
+  height: 15px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.6;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.phone-copy-button:hover {
+  background: var(--forest);
+  border-color: var(--forest);
+  color: #fff;
+  transform: translateY(-1px);
+}
+
+.phone-copy-button.is-copied {
+  background: #e2ebdf;
+  border-color: #9caf96;
+  color: #38533f;
+}
+
+.phone-copy-button:focus-visible {
+  outline: 2px solid #879985;
+  outline-offset: 3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .phone-copy-button {
+    transition: none;
+  }
+}
