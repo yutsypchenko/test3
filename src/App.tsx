@@ -199,9 +199,9 @@ function App() {
           </div>
         </section>
 
-        <section className="perks-section section-space">
+        <section className="perks-section section-space" aria-label="Наші переваги квіткової майстерні">
           <div className="container">
-            <div className="text-center perks-heading"><p className="eyebrow">НАШ ПІДХІД</p><h2>Турбота у <em>кожній деталі</em></h2></div>
+            <div className="text-center perks-heading"><p className="eyebrow">НАШІ ПЕРЕВАГИ</p><h2>Турбота у <em>кожній деталі</em></h2></div>
             <div className="row g-4 mt-2">
               {perks.map((perk) => (
                 <div className="col-md-4" key={perk.title}>
