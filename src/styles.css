@@ -448,3 +448,22 @@ html {
     transform: none;
   }
 }
+
+
+/* Keep the bouquet counter number visually separate from its label */
+.bouquet-count {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 0.5rem;
+  flex-shrink: 0;
+}
+
+.bouquet-count-number {
+  display: inline-block;
+  font-weight: 700;
+  line-height: 1;
+}
+
+.bouquet-count-label {
+  display: inline-block;
+}
