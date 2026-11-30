@@ -223,7 +223,7 @@ function App() {
                   <div className="contact-details">
                     <div><span>ТЕЛЕФОН</span><a href="tel:+380671234567">+38 (067) 123 45 67</a></div>
                     <div><span>INSTAGRAM</span><a href="https://www.instagram.com/" target="_blank" rel="noreferrer">@pelustka.flowers ↗</a></div>
-                    <div><span>ГРАФІК</span><p>Щодня · 09:00–20:00</p></div>
+                    <div className="contact-hours bg-light border rounded-2 p-3" aria-label="Графік роботи магазину"><span>ГРАФІК РОБОТИ</span><strong>Щодня</strong><p>09:00–20:00</p></div>
                   </div>
                 </div>
                 <div className="col-lg-5 offset-lg-1">
