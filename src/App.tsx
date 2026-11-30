@@ -172,6 +172,7 @@ function App() {
           <div className="container">
             <div className="section-heading d-flex flex-column flex-md-row justify-content-between align-items-md-end">
               <div><p className="eyebrow">НАШІ ФАВОРИТИ</p><h2>Букети з <em>характером</em></h2></div>
+              <div className="bouquet-count" aria-live="polite"><span className="bouquet-count-number">{flowers.length}</span><span className="bouquet-count-label">букети в каталозі</span></div>
               <p>Кожна композиція — маленька історія,<br className="d-none d-md-block" /> створена саме для особливого моменту.</p>
             </div>
             <div className="row g-4 bouquet-grid">
