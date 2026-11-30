@@ -235,9 +235,9 @@ function App() {
                   <h2>Нехай сьогодні<br />розквітне <em>щось гарне</em></h2>
                   <p className="contact-lead">Розкажіть, для кого букет — ми допоможемо підібрати квіти, які скажуть саме те, що потрібно.</p>
                   <div className="contact-details">
-                    <div className="phone-contact"><span>ТЕЛЕФОН</span><div className="d-flex flex-wrap align-items-center gap-2"><a href="tel:+380671234567">+38 (067) 123 45 67</a><button className="btn btn-outline-green btn-sm" type="button" onClick={copyPhoneNumber} aria-label="Скопіювати номер телефону">{phoneCopied ? "Скопійовано ✓" : "Копіювати"}</button></div>{copyError && <small className="text-muted" role="status">Не вдалося скопіювати. Виділіть номер і скопіюйте його вручну.</small>}</div>
-                    <div><span>INSTAGRAM</span><a href="https://www.instagram.com/" target="_blank" rel="noreferrer">@pelustka.flowers ↗</a></div>
-                    <div className="contact-hours bg-light border rounded-2 p-3" aria-label="Графік роботи магазину"><span>ГРАФІК РОБОТИ</span><strong>Щодня</strong><p>09:00–20:00</p></div>
+                    <div className="contact-item phone-contact"><span className="contact-icon" aria-hidden="true" title="Зателефонувати">☎</span><div className="contact-item-content"><span>ТЕЛЕФОН</span><div className="d-flex flex-wrap align-items-center gap-2"><a href="tel:+380671234567">+38 (067) 123 45 67</a><button className="btn btn-outline-green btn-sm" type="button" onClick={copyPhoneNumber} aria-label="Скопіювати номер телефону" title="Скопіювати номер у буфер обміну">{phoneCopied ? "Скопійовано ✓" : "Копіювати"}</button></div>{copyError && <small className="text-muted" role="status">Не вдалося скопіювати. Виділіть номер і скопіюйте його вручну.</small>}</div></div>
+                    <div className="contact-item"><span className="contact-icon" aria-hidden="true" title="Instagram">◎</span><div className="contact-item-content"><span>INSTAGRAM</span><a href="https://www.instagram.com/" target="_blank" rel="noreferrer" title="Відкрити Instagram у новій вкладці">@pelustka.flowers ↗</a></div></div>
+                    <div className="contact-item contact-hours"><span className="contact-icon" aria-hidden="true" title="Години роботи">◷</span><div className="contact-item-content"><span>ГРАФІК РОБОТИ</span><strong>Щодня</strong><p>09:00–20:00</p></div></div>
                   </div>
                 </div>
                 <div className="col-lg-5 offset-lg-1">
