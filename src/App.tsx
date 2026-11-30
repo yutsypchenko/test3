@@ -105,16 +105,43 @@ function App() {
                 <span className="bouquet-sparkle sparkle-one">✧</span>
                 <span className="bouquet-sparkle sparkle-two">✳</span>
                 <div className="real-bouquet-scene">
-                  <img
-                    className="real-bouquet-photo"
-                    src="https://images.unsplash.com/photo-1525310072745-f49212b5ac6d?auto=format&fit=crop&w=1400&q=90"
-                    alt="Великий пишний букет рожевих і кремових квітів у флористичному пакуванні"
-                    loading="lazy"
-                  />
-                  <span className="photo-petal petal-a" aria-hidden="true">✿</span>
-                  <span className="photo-petal petal-b" aria-hidden="true">✿</span>
-                  <span className="photo-petal petal-c" aria-hidden="true">✧</span>
-                </div>          </svg>
+                  <svg className="botanical-bouquet" viewBox="0 0 620 500" role="img" aria-label="Великий букет рожевих, кремових та персикових квітів із листям">
+                    <defs>
+                      <radialGradient id="petalPink" cx="38%" cy="30%"><stop offset="0" stopColor="#fff5ed"/><stop offset=".62" stopColor="#e9a9aa"/><stop offset="1" stopColor="#bd737e"/></radialGradient>
+                      <radialGradient id="petalCream" cx="35%" cy="28%"><stop offset="0" stopColor="#fffdf0"/><stop offset=".7" stopColor="#f1dfbd"/><stop offset="1" stopColor="#c9a77d"/></radialGradient>
+                      <radialGradient id="petalPeach" cx="35%" cy="28%"><stop offset="0" stopColor="#fff0df"/><stop offset=".7" stopColor="#e9ad91"/><stop offset="1" stopColor="#b97869"/></radialGradient>
+                      <radialGradient id="flowerHeart"><stop offset="0" stopColor="#754b36"/><stop offset=".5" stopColor="#b88750"/><stop offset="1" stopColor="#e6c27b"/></radialGradient>
+                      <linearGradient id="leafGreen" x1="0" y1="0" x2="1" y2="1"><stop stopColor="#718b67"/><stop offset="1" stopColor="#294936"/></linearGradient>
+                      <linearGradient id="wrapPaper" x1="0" y1="0" x2="1" y2="1"><stop stopColor="#f7e9dc"/><stop offset="1" stopColor="#d7bca9"/></linearGradient>
+                    </defs>
+                    <ellipse cx="315" cy="454" rx="190" ry="20" fill="#6d6252" opacity=".13"/>
+                    <g className="bouquet-stems" fill="none" stroke="#456448" strokeWidth="5" strokeLinecap="round">
+                      <path d="M302 210 Q292 315 230 414"/><path d="M325 190 Q326 310 300 425"/><path d="M350 205 Q365 315 385 420"/>
+                      <path d="M265 245 Q245 330 190 400"/><path d="M375 245 Q405 330 445 400"/><path d="M220 280 Q205 345 160 392"/><path d="M410 280 Q430 340 485 395"/>
+                    </g>
+                    <g className="bouquet-leaf-cluster" fill="url(#leafGreen)" stroke="#34533a" strokeWidth="1.5">
+                      <path d="M252 315 Q190 260 177 305 Q203 344 252 315Z"/><path d="M254 340 Q292 275 320 302 Q310 342 254 340Z"/>
+                      <path d="M350 320 Q395 265 421 296 Q411 334 350 320Z"/><path d="M390 350 Q455 310 470 342 Q442 373 390 350Z"/>
+                      <path d="M210 360 Q155 325 145 357 Q168 388 210 360Z"/><path d="M300 370 Q260 330 242 360 Q263 390 300 370Z"/>
+                      <path d="M365 375 Q390 330 416 353 Q407 387 365 375Z"/>
+                    </g>
+                    <path d="M170 300 Q115 360 180 480 Q310 510 445 480 Q510 360 445 300 Q310 350 170 300Z" fill="url(#wrapPaper)" opacity=".92" stroke="#d3b9a7" strokeWidth="2"/>
+                    <path d="M170 300 Q300 365 445 300" fill="none" stroke="#fff8ef" strokeWidth="5" opacity=".8"/>
+                    <g className="bouquet-ribbon" fill="none" stroke="#b77e72" strokeWidth="10" strokeLinecap="round">
+                      <path d="M278 385 Q310 405 342 385"/><path d="M300 393 Q265 430 245 415"/><path d="M320 393 Q354 430 375 414"/>
+                    </g>
+                    <g className="bloom bloom-1" transform="translate(205 175) scale(.92)"><use href="#flowerPink"/></g>
+                    <g className="bloom bloom-2" transform="translate(300 125) scale(1.05)"><use href="#flowerCream"/></g>
+                    <g className="bloom bloom-3" transform="translate(400 175) scale(.94)"><use href="#flowerPeach"/></g>
+                    <g className="bloom bloom-4" transform="translate(145 255) scale(.72)"><use href="#flowerCream"/></g>
+                    <g className="bloom bloom-5" transform="translate(475 255) scale(.75)"><use href="#flowerPink"/></g>
+                    <g className="bloom bloom-6" transform="translate(255 265) scale(.78)"><use href="#flowerPeach"/></g>
+                    <g className="bloom bloom-7" transform="translate(365 270) scale(.8)"><use href="#flowerPink"/></g>
+                    <g id="flowerPink" className="flower-shape"><g fill="url(#petalPink)" stroke="#c47d86" strokeWidth="1"><ellipse cy="-23" rx="13" ry="28"/><ellipse cy="-23" rx="13" ry="28" transform="rotate(45)"/><ellipse cy="-23" rx="13" ry="28" transform="rotate(90)"/><ellipse cy="-23" rx="13" ry="28" transform="rotate(135)"/><ellipse cy="-23" rx="13" ry="28" transform="rotate(180)"/><ellipse cy="-23" rx="13" ry="28" transform="rotate(225)"/><ellipse cy="-23" rx="13" ry="28" transform="rotate(270)"/><ellipse cy="-23" rx="13" ry="28" transform="rotate(315)"/></g><circle r="13" fill="url(#flowerHeart)"/><circle r="5" fill="#704a34"/></g>
+                    <g id="flowerCream" className="flower-shape"><g fill="url(#petalCream)" stroke="#d6bd91" strokeWidth="1"><ellipse cy="-22" rx="12" ry="27"/><ellipse cy="-22" rx="12" ry="27" transform="rotate(40)"/><ellipse cy="-22" rx="12" ry="27" transform="rotate(80)"/><ellipse cy="-22" rx="12" ry="27" transform="rotate(120)"/><ellipse cy="-22" rx="12" ry="27" transform="rotate(160)"/><ellipse cy="-22" rx="12" ry="27" transform="rotate(200)"/><ellipse cy="-22" rx="12" ry="27" transform="rotate(240)"/><ellipse cy="-22" rx="12" ry="27" transform="rotate(280)"/><ellipse cy="-22" rx="12" ry="27" transform="rotate(320)"/></g><circle r="12" fill="url(#flowerHeart)"/><circle r="4" fill="#704a34"/></g>
+                    <g id="flowerPeach" className="flower-shape"><g fill="url(#petalPeach)" stroke="#c88c76" strokeWidth="1"><ellipse cy="-22" rx="13" ry="28"/><ellipse cy="-22" rx="13" ry="28" transform="rotate(45)"/><ellipse cy="-22" rx="13" ry="28" transform="rotate(90)"/><ellipse cy="-22" rx="13" ry="28" transform="rotate(135)"/><ellipse cy="-22" rx="13" ry="28" transform="rotate(180)"/><ellipse cy="-22" rx="13" ry="28" transform="rotate(225)"/><ellipse cy="-22" rx="13" ry="28" transform="rotate(270)"/><ellipse cy="-22" rx="13" ry="28" transform="rotate(315)"/></g><circle r="12" fill="url(#flowerHeart)"/><circle r="4" fill="#704a34"/></g>
+                  </svg>
+                </div>
               </div>
             </div>
           </div>
