@@ -416,3 +416,35 @@ html {
     transform: none;
   }
 }
+
+
+/* Додаткові ефекти наведення для головного та інформаційного фото */
+.hero-image {
+  transition: filter .45s ease;
+}
+.hero-image-wrap:hover .hero-image {
+  filter: saturate(1.12) brightness(1.03);
+}
+
+.about-visual {
+  overflow: hidden;
+}
+.about-visual img {
+  transition: transform .6s cubic-bezier(.2,.7,.2,1), filter .6s ease;
+}
+.about-visual:hover img {
+  transform: scale(1.045);
+  filter: saturate(1.08);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero-image,
+  .about-visual img,
+  .flower-photo-wrap img {
+    transition: none;
+  }
+  .about-visual:hover img,
+  .flower-card:hover .flower-photo-wrap img {
+    transform: none;
+  }
+}
