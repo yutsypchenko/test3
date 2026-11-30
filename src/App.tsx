@@ -39,8 +39,22 @@ const perks = [
 function App() {
   const [menuOpen, setMenuOpen] = useState(false)
   const [formSent, setFormSent] = useState(false)
+  const [phoneCopied, setPhoneCopied] = useState(false)
+  const [copyError, setCopyError] = useState(false)
 
   const closeMenu = () => setMenuOpen(false)
+
+  const copyPhoneNumber = async () => {
+    try {
+      await navigator.clipboard.writeText('+380671234567')
+      setPhoneCopied(true)
+      setCopyError(false)
+      window.setTimeout(() => setPhoneCopied(false), 2000)
+    } catch {
+      setCopyError(true)
+      setPhoneCopied(false)
+    }
+  }
 
   return (
     <>
@@ -221,7 +235,7 @@ function App() {
                   <h2>Нехай сьогодні<br />розквітне <em>щось гарне</em></h2>
                   <p className="contact-lead">Розкажіть, для кого букет — ми допоможемо підібрати квіти, які скажуть саме те, що потрібно.</p>
                   <div className="contact-details">
-                    <div><span>ТЕЛЕФОН</span><a href="tel:+380671234567">+38 (067) 123 45 67</a></div>
+                    <div className="phone-contact"><span>ТЕЛЕФОН</span><div className="d-flex flex-wrap align-items-center gap-2"><a href="tel:+380671234567">+38 (067) 123 45 67</a><button className="btn btn-outline-green btn-sm" type="button" onClick={copyPhoneNumber} aria-label="Скопіювати номер телефону">{phoneCopied ? "Скопійовано ✓" : "Копіювати"}</button></div>{copyError && <small className="text-muted" role="status">Не вдалося скопіювати. Виділіть номер і скопіюйте його вручну.</small>}</div>
                     <div><span>INSTAGRAM</span><a href="https://www.instagram.com/" target="_blank" rel="noreferrer">@pelustka.flowers ↗</a></div>
                     <div className="contact-hours bg-light border rounded-2 p-3" aria-label="Графік роботи магазину"><span>ГРАФІК РОБОТИ</span><strong>Щодня</strong><p>09:00–20:00</p></div>
                   </div>
