@@ -250,7 +250,7 @@ function App() {
                     <label htmlFor="client-phone">Номер телефону</label>
                     <input id="client-phone" className="form-control" type="tel" placeholder="+38 (___) ___ __ __" required />
                     <button className="btn btn-dark-green w-100" type="submit">Надіслати заявку <span>↗</span></button>
-                    {formSent && <div className="form-success" role="status">Дякуємо! Демонстраційну заявку сформовано. Зв’яжіться з нами телефоном.</div>}
+                    {formSent && <div className="form-success" role="status"><span className="form-success-icon" aria-hidden="true">✓</span><strong>Дякуємо за вашу заявку!</strong><span>Ми отримали ваш запит. Будь ласка, очікуйте на дзвінок від нашого флориста.</span></div>}
                     <small>Натискаючи кнопку, ви погоджуєтесь на зв’язок щодо вашого замовлення.</small>
                   </form>
                 </div>
